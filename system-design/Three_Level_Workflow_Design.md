@@ -18,7 +18,7 @@ What should we build? — ဘာတွေ တည်ဆောက်ရမလဲ�
 
 ### Sample Diagram
 
-![Hotel management example diagram, level 1](assets/three-level-workflow/business-feature-overview.png)
+![Hotel management example diagram, level 1](../assets/three-level-workflow/business-feature-overview.png)
 
 ဒီအဆင့်မှာ Feature အတွင်းပိုင်း လုပ်ဆောင်ပုံကို အသေးစိတ် မရေးဆွဲသေးပါဘူး။ ရရှိလာတဲ့ Diagram က Feature Overview Diagram ဖြစ်ပါတယ်။
 
@@ -34,7 +34,7 @@ User တွေ System ထဲကို ဘယ်လိုဝင်ရောက်
 
 ### Sample Diagram
 
-![Hotel management example diagram, level 2](assets/three-level-workflow/system-workflow.png)
+![Hotel management example diagram, level 2](../assets/three-level-workflow/system-workflow.png)
 
 ဒီအဆင့်မှာ Authentication၊ Authorization၊ User Roles နဲ့ System Navigation တို့ကို အဓိကထားပြီး Feature အတွင်းပိုင်း Business Logic ကို နောက်အဆင့်မှာ ဆက်လက်ရေးဆွဲပါမယ်။
 
@@ -50,7 +50,7 @@ Feature တစ်ခုချင်းစီအတွက် Input၊ Process၊ 
 
 ### Sample Diagram — Create Booking
 
-![Hotel management example diagram, level 3](assets/three-level-workflow/create-booking-workflow.png)
+![Hotel management example diagram, level 3](../assets/three-level-workflow/create-booking-workflow.png)
 
 အခြား Features တွေကိုလည်း သက်ဆိုင်ရာ Business Requirements အပေါ် အခြေခံပြီး ဒီပုံစံအတိုင်း ရေးဆွဲနိုင်ပါတယ်။
 
@@ -64,7 +64,7 @@ Feature တစ်ခုချင်းစီအတွက် Input၊ Process၊ 
 | 2. System Workflow | How does the overall system work? | Main system WFD |
 | 3. Feature Workflow | How does each feature work? | Detailed feature WFDs |
 
-![Three-level workflow design summary diagram](assets/three-level-workflow/workflow-summary.png)
+![Three-level workflow design summary diagram](../assets/three-level-workflow/workflow-summary.png)
 
 အဆင့် (၁) မှာ ဘာတွေတည်ဆောက်ရမလဲဆိုတာ သတ်မှတ်ပြီး အဆင့် (၂) မှာ System တစ်ခုလုံးရဲ့ လုပ်ဆောင်ပုံကို ရေးဆွဲပါ။ အဆင့် (၃) မှာတော့ Feature တစ်ခုချင်းစီရဲ့ Business Logic ကို အသေးစိတ် ရေးဆွဲပါ။
 
